@@ -1,0 +1,13 @@
+Dependencias de STOCKFLOW
+
+Instalación:  pip install -r ../requirements.txt
+
+Versiones con las que se ejecutó el proyecto (reales):
+  Python 3.13.18 (CPython)
+  pytest 9.1.1
+  matplotlib 3.11.2
+  reportlab 5.0.1
+
+La lógica, el generador y los benchmarks solo usan la biblioteca estándar.
+Si tu docente pide los paquetes incluidos en esta carpeta, descárgalos con:
+  pip download -r ../requirements.txt -d .

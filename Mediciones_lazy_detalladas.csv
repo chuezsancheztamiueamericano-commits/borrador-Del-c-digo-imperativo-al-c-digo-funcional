@@ -1,0 +1,13 @@
+paradigma,N,repeticion,tiempo_ms,memoria_peak_MB,equivalencia,notas
+inmediata,100000,1,209.0706,12.9659,True,gc desactivado durante la medición; tracemalloc: pico adicional a la entrada
+inmediata,100000,2,128.0529,12.9659,True,gc desactivado durante la medición; tracemalloc: pico adicional a la entrada
+inmediata,100000,3,121.421,12.9659,True,gc desactivado durante la medición; tracemalloc: pico adicional a la entrada
+perezosa,100000,1,291.4011,4.2265,True,gc desactivado durante la medición; tracemalloc: pico adicional a la entrada
+perezosa,100000,2,277.2938,4.2265,True,gc desactivado durante la medición; tracemalloc: pico adicional a la entrada
+perezosa,100000,3,268.7201,4.2265,True,gc desactivado durante la medición; tracemalloc: pico adicional a la entrada
+inmediata,1000000,1,1464.334,129.3595,True,gc desactivado durante la medición; tracemalloc: pico adicional a la entrada
+inmediata,1000000,2,1758.1245,129.3595,True,gc desactivado durante la medición; tracemalloc: pico adicional a la entrada
+inmediata,1000000,3,1851.8013,129.3595,True,gc desactivado durante la medición; tracemalloc: pico adicional a la entrada
+perezosa,1000000,1,2611.7537,41.8391,True,gc desactivado durante la medición; tracemalloc: pico adicional a la entrada
+perezosa,1000000,2,2847.1962,41.8391,True,gc desactivado durante la medición; tracemalloc: pico adicional a la entrada
+perezosa,1000000,3,2592.4724,41.8391,True,gc desactivado durante la medición; tracemalloc: pico adicional a la entrada
